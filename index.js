@@ -1,5 +1,5 @@
 const http = require('http');
-http.createServer((req, res) => { res.end('Bot online!'); }).listen(process.env.PORT || 3000);
+http.createServer((req, res) => { res.end('Bot online!'); }).listen(process.env.PORT || 3000, '0.0.0.0')
 const { default: makeWASocket, useMultiFileAuthState } = require('@whiskeysockets/baileys');
 const sharp = require('sharp');
 const pino = require('pino');
